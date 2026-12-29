@@ -1,0 +1,16 @@
+{
+  "id": "paseo-auto-resume",
+  "name": "Codex Auto Resume",
+  "icon": "assets/icon.png",
+  "media": ["assets/quota-en.png"],
+  "description": "Resume quota-interrupted Codex chats in Paseo when Magpie reports available quota.",
+  "translations": {
+    "zh-CN": {
+      "name": "Codex 自动续跑",
+      "media": ["assets/quota-zh-CN.png"],
+      "description": "Magpie 检测到额度恢复后，自动继续因额度耗尽而中断的 Codex 对话。"
+    }
+  },
+  "requirements": { "paseo": ">=0.22.4" },
+  "build": [["npm", "ci", "--omit=dev", "--ignore-scripts"]]
+}

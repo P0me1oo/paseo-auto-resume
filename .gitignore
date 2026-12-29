@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+*.log
+.env
+.env.*
+.npmrc
+.DS_Store
+coverage/
+plugin-data/
+jobs.json
+quotas.json
+worker-owner-endpoint.json

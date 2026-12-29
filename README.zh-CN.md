@@ -1,8 +1,8 @@
 # Codex 自动续跑
 
-[English](README.md) | [更新日志](CHANGELOG.md) | [MIT 许可证](LICENSE)
+[English](README.en.md) | [简体中文](README.md) | [更新日志](CHANGELOG.md) | [MIT 许可证](LICENSE)
 
-作者 **P0me1oo**。这是一个 [Paseo](https://paseo.sh) 插件，可为每个 Codex 对话单独开启。对话因额度耗尽中断后，插件会等 [Magpie](https://github.com/yetone/magpie) 检测到可用额度，再向原对话发送 **继续**。新一轮会沿用对话的权限，可能消耗额度或调用工具。
+可为每个 Codex 对话单独开启自动续跑。对话因额度耗尽中断后，插件会等 [Magpie](https://github.com/yetone/magpie) 检测到可用额度，再向原对话发送 **继续**。新一轮会沿用对话的权限，可能消耗额度或调用工具。
 
 ![侧栏显示等待额度重置中，输入框上方显示预计续跑时间](assets/quota-zh-CN.png)
 

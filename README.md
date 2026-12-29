@@ -1,6 +1,6 @@
 # Codex Auto Resume
 
-[简体中文](README.zh-CN.md)  |  [Changelog](CHANGELOG.md)
+[简体中文](README.zh-CN.md) | [Changelog](CHANGELOG.md) | [MIT license](LICENSE)
 
 A [Paseo](https://paseo.sh) plugin by **P0me1oo**. Choose which Codex chats may resume automatically after a quota interruption. The plugin waits for [Magpie](https://github.com/yetone/magpie) to report available quota, then sends **继续** (“Continue”) in the same chat. That new turn can use tools and quota under the chat’s existing permissions.
 
@@ -10,7 +10,7 @@ A [Paseo](https://paseo.sh) plugin by **P0me1oo**. Choose which Codex chats may 
 
 1. Use Linux with Paseo 0.22.4 or later, Git and npm. Both the app and daemon need to meet the Paseo minimum. The local socket integration was tested on 0.22.4.
 2. Configure Magpie for Codex as the user running the daemon. Check that `magpie quota codex --json` reports your Codex quota windows. The output may contain account details. Keep it private.
-3. Enable plugins in Paseo settings. Review the source before trusting the plugin. Backend plugins run with the daemon user’s permissions. In the plugin installer, enter `git:P0me1oo/paseo-auto-resume` or run the following commands once the repository is available.
+3. Enable plugins in Paseo settings. Review the source before trusting the plugin. Backend plugins run with the daemon user’s permissions. In the plugin installer, enter `git:P0me1oo/paseo-auto-resume` or run the following commands.
 
 ```bash
 paseo plugin add git:P0me1oo/paseo-auto-resume

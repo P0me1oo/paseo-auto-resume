@@ -2,6 +2,11 @@
   "name": "paseo-auto-resume",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P0me1oo/paseo-auto-resume.git"
+  },
   "description": "Resume quota-interrupted Codex chats in Paseo when Magpie reports available quota.",
   "files": [
     "paseo-plugin.json",

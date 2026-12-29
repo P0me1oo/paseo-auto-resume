@@ -1,6 +1,6 @@
 # Codex 自动续跑
 
-[English](README.md)  |  [更新日志](CHANGELOG.md)
+[English](README.md) | [更新日志](CHANGELOG.md) | [MIT 许可证](LICENSE)
 
 作者 **P0me1oo**。这是一个 [Paseo](https://paseo.sh) 插件，可为每个 Codex 对话单独开启。对话因额度耗尽中断后，插件会等 [Magpie](https://github.com/yetone/magpie) 检测到可用额度，再向原对话发送 **继续**。新一轮会沿用对话的权限，可能消耗额度或调用工具。
 
@@ -10,7 +10,7 @@
 
 1. 准备 Linux、Git 和 npm。Paseo 客户端和后台需为 0.22.4 或更高版本，本机套接字连接已在 0.22.4 验证。
 2. 以运行 Paseo 的用户身份为 Codex 配置 Magpie。运行 `magpie quota codex --json` 确认能看到 Codex 额度窗口。输出可能含账号信息，请勿公开粘贴。
-3. 在 Paseo 设置中启用插件。后台插件能以 Paseo 进程的权限运行，请先检查源码。仓库可用后，在插件安装来源中填写 `git:P0me1oo/paseo-auto-resume`，或运行以下命令。
+3. 在 Paseo 设置中启用插件。后台插件能以 Paseo 进程的权限运行，请先检查源码。在插件安装来源中填写 `git:P0me1oo/paseo-auto-resume`，或运行以下命令。
 
 ```bash
 paseo plugin add git:P0me1oo/paseo-auto-resume

@@ -1,11 +1,12 @@
 # Paseo registry submission
 
-Use the [official form](https://github.com/getpaseo/plugins/issues/new?template=submit-plugin.yml) once the GitHub source is public. The form applies the label that starts review. Select the exact commit to review or let the reviewer resolve the main branch.
+Use the [official form](https://github.com/getpaseo/plugins/issues/new?template=submit-plugin.yml). The form applies the label that starts review. Select the exact commit to review or let the reviewer resolve the main branch.
 
 | Field | Value |
 | --- | --- |
 | Title | Codex Auto Resume |
 | Author | P0me1oo |
+| License | [MIT](LICENSE) |
 | Source | https://github.com/P0me1oo/paseo-auto-resume |
 | Primary category | Orchestration |
 | Additional category | Sidebar |
